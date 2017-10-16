@@ -1,1 +1,1 @@
-https://github.com/MyCATApache/tcp-proxy.wiki.git
+https://github.com/MyCATApache/tcp-proxy.wiki
